@@ -1,0 +1,1 @@
+esquema base do jogo8bit.
